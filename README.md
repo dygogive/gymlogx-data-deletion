@@ -1,2 +1,2 @@
-# gymlogx-data-deletion
-How to Delete Your Data GymLogX
+# gymbuilder-data-deletion
+How to Delete Your Data Gym Builder
